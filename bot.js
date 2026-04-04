@@ -1,4 +1,4 @@
-import "dotenv/config";
+impor
 import {
   Client,
   GatewayIntentBits,
