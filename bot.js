@@ -1,4 +1,4 @@
-impor
+im
 import {
   Client,
   GatewayIntentBits,
